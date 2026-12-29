@@ -13,7 +13,7 @@ export DEPLOY_VULKAN=1
 export ANYLINUX_LIB=1
 
 # Deploy dependencies
-quick-sharun /usr/bin/dolphin-* /usr/lib/libnss_mdns*_minimal.so*
+quick-sharun /usr/bin/dolphin-*
 
 # Additional changes can be done in between here
 
